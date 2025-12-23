@@ -1,0 +1,37 @@
+/* eksternal */
+* {
+  box-sizing: border-box;
+}
+
+audio, video {
+  display: block;
+  margin: 20px auto;
+  transition: transform 0.3s ease;
+}
+
+audio:hover, video:hover {
+  transform: scale(1.03);
+}
+
+ol li {
+  margin: 8px 0;
+}
+
+h2, h3 {
+  transition: color 0.3s ease;
+}
+
+h2:hover, h3:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #ffdf5d, 0 0 20px #ffdf5d;
+}
+
+/* efek glow lembut untuk seluruh body */
+body {
+  animation: bgGlow 6s ease-in-out infinite alternate;
+}
+
+@keyframes bgGlow {
+  0% { background-color: rgba(0, 0, 0, 0.8); }
+  100% { background-color: rgba(10, 10, 10, 0.9); }
+}
