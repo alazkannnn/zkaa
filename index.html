@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPU | Edukasi Komputer</title>
+
+  <!--bootstrap-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!--animasi-->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!--animasi page-->
+  <style>
+    body {
+      animation: fadePage 0.5s ease;
+    }
+
+    @keyframes fadePage {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .card {
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    }
+    .img-wrap-left {
+    float: left;
+    max-width: 280px;
+    margin: 0 20px 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  }
+
+  /*animasi banner*/
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s ease;
+  }
+
+  .fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .hero {
+  background: linear-gradient(135deg, #198754, #0f5132);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 100% 100% 0 0;
+}
+
+  </style>
+</head>
+
+<body class="bg-dark text-white">
+
+<!--nav-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-warning" href="#"> Edukasi Komputer</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bstarget="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="sejarah.html">Sejarah</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!--hero-->
+<section class="hero text-center p-5">
+  <div class="container position-relative" data-aos="fade-up">
+    <h1>Mengenal Apa Itu CPU?</h1>
+    <p class="lead">Belajar Dasar Komputer Modern</p>
+    <a href="#materi" class="btn btn-light mt-2">Pelajari</a>
+  </div>
+</section>
+
+
+<!--konten-->
+<div class="container my-5" id="materi">
+
+  <div class="card bg-black text-white shadow mb-4" data-aos="fade-up">
+    <div class="card-body">
+      <p>Dengerin lagu sambil belajar biar makin santai 🎧</p>
+      <audio controls class="w-100">
+        <source src="mus/bruno.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+<div class="mb-4" data-aos="fade-up">
+
+  <img src="pict/cpu2.jpg" class="img-wrap-left">
+
+  <p>
+<b>CPU (Central Processing Unit)</b> adalah komponen inti dalam sistem komputer yang berperan sebagai
+<mark>pusat pengendali</mark> dan <mark>pengolah data</mark>. CPU sering disebut sebagai
+<mark>otak komputer</mark> karena semua aktivitas komputer, mulai dari yang paling sederhana
+hingga yang paling kompleks, diproses melalui komponen ini.
+</p>
+
+<p>
+Setiap perintah yang diberikan pengguna, seperti mengetik di keyboard, membuka aplikasi,
+menjalankan game, hingga memutar video, akan diterjemahkan menjadi instruksi mesin
+yang kemudian diproses oleh CPU. Instruksi-instruksi tersebut berasal dari perangkat lunak
+(software) yang tersimpan di media penyimpanan dan dimuat ke dalam memori utama (RAM)
+sebelum akhirnya dieksekusi oleh CPU.
+</p>
+
+<p>
+CPU bekerja melalui sebuah mekanisme yang disebut <b>siklus instruksi</b>, yang terdiri dari
+empat tahap utama yaitu <b>fetch, decode, execute, dan store</b>.
+Pada tahap <i>fetch</i>, CPU mengambil instruksi dari memori.
+Selanjutnya pada tahap <i>decode</i>, instruksi tersebut diterjemahkan agar dapat dipahami oleh CPU.
+Pada tahap <i>execute</i>, CPU menjalankan instruksi tersebut, misalnya melakukan perhitungan,
+pemindahan data, atau pengambilan keputusan logika.
+Terakhir, pada tahap <i>store</i>, hasil pemrosesan disimpan kembali ke memori.
+</p>
+
+<p>
+<br>
+Proses siklus instruksi ini terjadi sangat cepat, bahkan pada prosesor modern dapat mencapai
+kecepatan miliaran siklus per detik. Kecepatan ini diukur dalam satuan <b>Hertz (Hz)</b>,
+yang biasanya dituliskan dalam <b>GHz (Gigahertz)</b>. Semakin tinggi kecepatan clock CPU,
+maka semakin cepat pula CPU dalam mengeksekusi instruksi.
+</p>
+
+<p>
+Secara struktur, CPU tersusun atas beberapa bagian utama. <b>Control Unit (CU)</b> berfungsi
+mengatur jalannya instruksi dan mengendalikan aliran data antara CPU, memori, dan perangkat keras lainnya.
+<b>Arithmetic Logic Unit (ALU)</b> bertugas melakukan operasi aritmatika seperti penjumlahan,
+pengurangan, perkalian, serta operasi logika seperti perbandingan dan pengambilan keputusan.
+Selain itu terdapat <b>Register</b>, yaitu memori berukuran kecil namun sangat cepat yang digunakan
+untuk menyimpan data dan instruksi sementara selama proses berlangsung.
+</p>
+
+<p>
+Performa CPU juga sangat dipengaruhi oleh <b>jumlah core</b> yang dimilikinya.
+CPU dengan banyak core mampu menjalankan beberapa proses secara bersamaan
+(<i>multitasking</i>) dengan lebih efisien. Teknologi seperti <i>multi-core</i> dan
+<i>hyper-threading</i> memungkinkan CPU menangani beban kerja yang lebih berat tanpa
+mengorbankan kinerja sistem.
+</p>
+
+<p>
+Selain itu, arsitektur CPU juga berperan penting dalam menentukan efisiensi dan performa.
+Arsitektur modern dirancang agar lebih hemat daya, lebih cepat, dan mampu mendukung
+berbagai teknologi terbaru seperti kecerdasan buatan (AI), komputasi grafis,
+dan pemrosesan data berskala besar.
+</p>
+
+<p>
+Dalam kehidupan sehari-hari, CPU digunakan tidak hanya pada komputer desktop dan laptop,
+tetapi juga pada smartphone, tablet, server, perangkat IoT, hingga sistem otomasi industri.
+Perkembangan CPU yang semakin canggih menjadi salah satu faktor utama pesatnya kemajuan
+teknologi digital di era modern.
+</p>
+
+<p>
+Sebagai kesimpulan, CPU merupakan komponen paling vital dalam sistem komputer.
+Tanpa CPU, komputer tidak dapat menjalankan perintah apa pun.
+Oleh karena itu, pemahaman tentang cara kerja dan peran CPU sangat penting
+dalam dunia teknologi informasi dan komputer.
+</p>
+</div>
+
+<div style="clear: both;">
+
+</div>
+    </div>
+  </div>
+
+  <h2 class="text-warning mb-3" data-aos="fade-up">Fungsi Utama CPU</h2>
+  <ul class="list-group list-group-flush mb-4" data-aos="fade-up">
+    <li class="list-group-item bg-dark text-white">Menjalankan instruksi program</li>
+    <li class="list-group-item bg-dark text-white">Operasi aritmatika & logika</li>
+    <li class="list-group-item bg-dark text-white">Mengatur RAM & I/O</li>
+    <li class="list-group-item bg-dark text-white">Mengontrol alur data</li>
+  </ul>
+
+  <h2 class="text-warning mb-3" data-aos="fade-up">Jenis & Contoh CPU</h2>
+  <div class="row g-3">
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card bg-black text-white text-center">
+        <div class="card-body">
+          <img src="pict/intel_16183600.png" width="50">
+          <h5 class="mt-2">Intel</h5>
+          <p>Core i3–i9</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card bg-black text-white text-center">
+        <div class="card-body">
+          <img src="pict/amd2.png" width="50">
+          <h5 class="mt-2">AMD</h5>
+          <p>Ryzen</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card bg-black text-white text-center">
+        <div class="card-body">
+          <img src="pict/apple.png" width="50">
+          <h5 class="mt-2">Apple</h5>
+          <p>M1 / M2</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card bg-black text-white text-center">
+        <div class="card-body">
+          <img src="pict/quall.png" width="50">
+          <h5 class="mt-2">Qualcomm</h5>
+          <p>Snapdragon</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="text-warning mt-5 mb-3" data-aos="fade-up">Video Penjelasan</h2>
+  <video controls class="w-100 rounded shadow" data-aos="fade-up">
+    <source src="vid/cara_kerja_cpu.mp4" type="video/mp4">
+  </video>
+
+  <div class="card bg-black text-white shadow mt-4" data-aos="fade-up">
+    <div class="card-body">
+      <h2 class="text-warning">Kesimpulan</h2>
+      <p>
+        CPU adalah komponen paling vital dalam komputer modern
+        yang menentukan performa dan kemampuan multitasking.
+      </p>
+      <!--konten-->
+    </div>
+  </div>
+
+</div>
+
+<!--footer-->
+<footer class="bg-dark text-center p-3">
+  © 2025 Edukasi Komputer | Bootstrap
+</footer>
+
+<!--js__-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true });
+</script>
+
+</body>
+</html>
